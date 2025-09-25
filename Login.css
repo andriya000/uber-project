@@ -1,0 +1,166 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#nav{
+    height: 80px;
+    width: 100%;
+    background-color: black;
+}
+
+h2{
+    font-size: 32px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 18px;
+    margin-left: 50px;
+    position: absolute;
+    color:white;
+}
+#box{
+    height: 580px;
+    width: 380px;
+    background-color: white;
+    margin-left: 570px;
+    margin-top: 70px;
+    position: absolute;
+}
+.your{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 25px;
+    margin-top: 10px;
+    position: absolute;
+}
+input{
+    margin-left: 26px;
+    margin-top: 80px;
+    position: absolute;
+    height: 45px;
+    width: 328px;
+    background-color: rgba(228, 228, 254, 0.816);
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+
+}
+.b1{
+      margin-left: 26px;
+    margin-top: 142px;
+    position: absolute;
+    height: 45px;
+    width: 328px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: white;
+    
+}
+.b1:hover{
+     background-color: rgba(38, 38, 38, 0.99);
+     transition: 1m;
+}
+p{
+    margin-top: 205px;
+    margin-left: 26px;
+    position: absolute;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
+}
+.b2{
+       margin-left: 26px;
+    margin-top: 242px;
+    position: absolute;
+    height: 45px;
+    width: 328px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(228, 228, 254, 0.816);
+    color: black;
+}
+.b2:hover{
+   background-color: whitesmoke;
+     transition: 1m;
+     }
+.google{
+    height: 25px;
+    width: 25px;
+    margin-top: 252px;
+    margin-left: 60px;
+    position: absolute;
+}
+.b3{
+       margin-left: 26px;
+    margin-top: 300px;
+    position: absolute;
+    height: 45px;
+    width: 328px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(228, 228, 254, 0.816);
+    color: black;
+}
+.b3:hover{
+      background-color:whitesmoke;
+     transition: 1m;
+    
+}
+.Apple{
+    height: 25px;
+    width: 42px;
+    margin-top: 310px;
+    margin-left: 55px;
+    position: absolute;
+}
+.p2{
+    margin-top: 362px;
+    margin-left: 26px;
+    position: absolute;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
+}
+.b4{
+       margin-left: 26px;
+    margin-top: 395px;
+    position: absolute;
+    height: 45px;
+    width: 328px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(228, 228, 254, 0.816);
+    color: black;
+}
+.b4:hover{
+       background-color: whitesmoke;
+     transition: 1m;
+}
+.qr{
+    height: 30px;
+    width: 32px;
+    margin-top: 402px;
+    margin-left: 60px;
+    position: absolute;
+
+}
+.p3{
+    margin-left: 32px;
+    margin-top: 470px;
+    position: absolute;
+    width: 302px;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    color:gray;
+
+   
+   
+
+}

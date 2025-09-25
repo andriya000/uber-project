@@ -1,0 +1,687 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+/* header---------- */
+#rec{
+    height: 70px;
+    width: 100%;
+    background-color: black;
+}
+h2{
+    color: white;
+    margin-top: 10px;
+    margin-left: 180px;
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 95px;
+}
+ul{
+    margin-left: 355px;
+    position: absolute;
+    margin-top: 28px;
+   
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+li{
+    display: inline;
+    margin-left: 15px;
+    margin-top: 50px;
+ 
+    font-family: Arial, Helvetica, sans-serif;
+}
+#links{
+    height: 70px;
+    width: 450px;
+    background-color:black;
+    margin-left:935PX;
+}
+.img{
+    height: 20px;
+    width: 25px;
+    margin-left:15px;
+    margin-top: 28px;
+    position: absolute;
+}
+.en{
+    margin-top: 28px;
+    margin-left: 50px;
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+.contact{
+     margin-top: 28px;
+    margin-left: 105px;
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    width: 200px;
+
+}
+.img1{
+    margin-left:192px;
+    margin-top: 18px;
+    position: absolute;
+    height: 40px;
+    width: 50px;
+    z-index: 1;
+
+}
+.log{
+    height: 40px;
+    width: 130px;
+    margin-left: 201px;
+    margin-top: 20px;
+    position: absolute;
+    color: rgba(255, 255, 255, 0.126);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color:black;
+}
+.gs{
+    margin-left: 325px;
+    margin-top: 20px;
+    position: absolute;
+    height: 40px;
+    width: 100px;
+    color: black;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 120px;
+     border: none;
+     background-color:white;
+}
+ 
+/* image------------- */
+
+#box1{
+    height: 750px;
+    width: 100%;
+    background-color: skyblue;
+}
+h1{
+    margin-top: 100px;
+    margin-left: 490px;
+    position: absolute;
+    width: 572px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+
+}
+#pic1{
+    height: 510px;
+    width: 716px;
+    background-color:skyblue;
+    margin-left: 30px;
+    margin-top: 230px;
+    position: absolute;
+}
+.girl{
+    height: 300px;
+    width: 400px;
+    margin-top: -40px;
+    margin-left: 90px;
+    position: absolute;
+}
+.q1{
+    margin-left: 70px;
+    margin-top: 470px;
+    position: absolute;
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.point1{
+      margin-left: 87px;
+    margin-top: 522px;
+    position: absolute;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.point2{
+      margin-left: 87px;
+    margin-top: 550px;
+    position: absolute;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.point3{
+      margin-left: 87px;
+    margin-top: 576px;
+    position: absolute;
+    width: 700px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.sign{
+    height: 50px;
+    width: 152px;
+    margin-top: 655px;
+    margin-left: 72px;
+    position: absolute;
+    border: none;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+}
+.boy{
+     height: 300px;
+    width: 400px;
+    margin-top: -40px;
+    margin-left: 180px;
+    position: absolute;
+
+}
+#pic2{
+    height: 510px;
+    width: 716px;
+    background-color: skyblue;
+    margin-left: 795px;
+    margin-top: 230px;
+    position: absolute;
+}
+.q2{
+    margin-left: 842px;
+    margin-top: 470px;
+    position: absolute;
+    width: 640px;
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.point4{
+      margin-left: 860px;
+    margin-top: 522px;
+    position: absolute;
+    width: 330px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.point5{
+      margin-left: 860px;
+    margin-top: 550px;
+    position: absolute;
+    width: 500px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.point6{
+    margin-left: 860px;
+    margin-top: 592px;
+    position: absolute;
+    width: 605px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif
+}
+.sale{
+    height: 50px;
+    width: 152px;
+    margin-top: 655px;
+    margin-left: 840px;
+    position: absolute;
+    border: none;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+}
+#content{
+    height: 600px;
+    width: 100%;
+    background-color: white;
+    margin-left: -25px;
+    margin-top: 750px;
+    position: absolute;
+
+}
+.not{
+    margin-left: 210px;
+    margin-top: 60px;
+    position: absolute;
+    color: black;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.check{
+    margin-left: 210px;
+    margin-top: 125px;
+    position: absolute;
+    color: gray;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#box2{
+    height: 240px;
+    width:396px;
+    background-color:white;
+    margin-top: 210px;
+    margin-left:210px;
+    position: absolute;
+
+}
+.book{
+    height: 20px;
+    width: 20px;
+    margin-left: 2px;
+    margin-top: 2px;
+    position: absolute;
+}
+.our{
+    margin-top: 45px;
+    margin-left: 0px;
+    position: absolute;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    width: 312px;
+}
+.learn{
+    margin-top: 80px;
+    margin-left: 0px;
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: gray;
+    width: 410px;
+}
+.guide{
+    margin-top: 180px;
+    margin-left: 0px;
+    position: absolute;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
+}
+.guide:hover{
+  text-decoration: underline;
+}
+#box3{
+    height: 240px;
+    width:396px;
+    background-color:white;
+    margin-top: 210px;
+    margin-left:625px;
+    position: absolute;
+
+}
+.road{
+    height: 20px;
+    width: 20px;
+    margin-left: 5px;
+    margin-top: 2px;
+    position: absolute;
+}
+.Prioritizing{
+    margin-top: 45px;
+    margin-left: 5px;
+    position: absolute;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    width: 362px;
+}
+.to{
+    margin-top: 80px;
+    margin-left: 5px;
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: gray;
+    width: 410px;
+}
+.article{
+    margin-top: 180px;
+    margin-left: 5px;
+    position: absolute;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
+}
+.article:hover{
+  text-decoration: underline;
+}
+#box4{
+    height: 240px;
+    width:420px;
+    background-color:white;
+    margin-top: 210px;
+    margin-left:1040px;
+    position: absolute;
+
+}
+.leaf{
+    height: 20px;
+    width: 20px;
+    margin-left: 0px;
+    margin-top: 2px;
+    position: absolute;
+}
+.lets{
+    margin-top: 45px;
+    margin-left:0px;
+    position: absolute;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    width: 375px;
+}
+.tackling{
+    margin-top: 80px;
+    margin-left: 0px;
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: gray;
+    width: 410px;
+}
+.how{
+    margin-top: 180px;
+    margin-left:0px;
+    position: absolute;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
+}
+.how:hover{
+  text-decoration: underline;
+}
+
+#blackbox{
+    height: 700px;
+    width: 100%;
+    background-color: black;
+    margin-left: 0px;
+    margin-top: 495px;
+    position: absolute;
+}
+.Uber{
+    margin-top: 80px;
+    margin-left: 235px;
+    position: absolute;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+.vhc{
+    margin-top: 170px;
+    margin-left: 235px;
+    position: absolute;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.vhc:hover{
+    text-decoration: underline;
+}
+.A{
+    margin-left: 235px;
+    margin-top: 260px;
+    position: absolute;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.a:hover{
+    transition: 1m;
+    background-color:rgb(74, 72, 72);
+    border-radius: 10px;
+}
+.series1{
+    margin-left: 220px;
+    margin-top: 285px;
+    position: absolute;
+    color: white;
+
+}
+.s1{
+     display: flex;
+     height: 10px;
+    font-size: 12px;
+    text-decoration:none;
+    margin-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.pro{
+    margin-left: 480px;
+    margin-top: 262px;
+    position: absolute;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+.series2{
+    margin-left: 465px;
+    margin-top: 286px;
+    position: absolute;
+    color: white;
+
+}
+.s2{
+     display: flex;
+     height: 10px;
+    font-size: 12px;
+    text-decoration:none;
+    margin-top: 20px;
+    width: 200px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.tr{
+    margin-left: 740px;
+    margin-top: 262px;
+    position: absolute;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+.series3{
+    margin-left: 730px;
+    margin-top: 286px;
+    position: absolute;
+    color: white;
+
+}
+.s3{
+     display: flex;
+     height: 10px;
+    font-size: 12px;
+    text-decoration:none;
+    margin-top: 20px;
+    width: 200px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.facebook{
+    margin-left: 230px;
+    margin-top: 460px;
+    position: absolute;
+    height: 15px;
+    width: 22px;
+}
+.facebook:hover{
+    transition: 1m;
+    background-color:black;
+    transform: scale(1.1);
+    width: 20px;
+}
+.uberx{
+    margin-left: 335px;
+    margin-top: 460px;
+    position: absolute;
+    height: 15px;
+    width: 22px;
+
+}
+.uberx:hover{
+    transition: 1m;
+    background-color:black;
+    transform: scale(1.1);
+    width: 20px;
+}
+.youtube{
+    margin-left: 430px;
+    margin-top: 460px;
+    position: absolute;
+    height: 15px;
+    width: 22px;
+}
+.youtube:hover{
+    transition: 1m;
+    background-color:black;
+    transform: scale(1.1);
+    width: 20px;
+}
+.linkedin{
+    margin-left: 530px;
+    margin-top: 460px;
+    position: absolute;
+    height: 18px;
+    width: 22px;
+}
+.linkedin:hover{
+    transition: 1m;
+    background-color:black;
+    transform: scale(1.1);
+    width: 20px;
+}
+.insta{
+      margin-left: 625px;
+    margin-top: 460px;
+    position: absolute;
+    height: 18px;
+    width: 22px;
+}
+.insta:hover{
+    transition: 1m;
+    background-color:black;
+    transform: scale(1.1);
+    width: 20px;
+}
+.language{
+   
+    margin-left: 1005px;
+    margin-top: 460px;
+    position: absolute;
+    width: 50px;
+    color: white;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.language:hover{
+    transition: 1m;
+    transform: scale(1.1);
+    background-color: rgb(72, 72, 72);
+    border-radius: 30px;
+}
+.l{
+    margin-left: 975px;
+    margin-top: 460px;
+    position: absolute;
+    height: 15px;
+    width: 19px;
+
+}.delhi{
+      margin-left: 1162px;
+    margin-top: 460px;
+    position: absolute;
+    width: 100px;
+    color: white;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.delhi:hover{
+    transition: 1s;
+     transform: scale(1.1);
+    background-color: rgb(72, 72, 72);
+    border-radius: 30px;
+}
+.d{
+     margin-left: 1132px;
+    margin-top: 460px;
+    position: absolute;
+    height: 15px;
+    width: 19px;
+
+}
+.g{
+    margin-left: 225px;
+    margin-top: 535px;
+    position: absolute;
+    height: 40px;
+    width: 115px;
+}
+.a{
+
+    margin-left: 350px;
+    margin-top: 535px;
+    position: absolute;
+    height: 40px;
+    width: 115px;
+}
+.privacy{
+    margin-left: 980px;
+    margin-top: 616px;
+    position: absolute;
+    color: gray;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.privacy:hover{
+    transition: 1m;
+    color: white;
+}
+.accessibility{
+    margin-left: 1050px;
+    margin-top: 616px;
+    position: absolute;
+    color: gray;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.accessibility:hover{
+    transition: 1m;
+    color: white;
+}
+.terms{
+     margin-left: 1130px;
+    margin-top: 616px;
+    position: absolute;
+    color: gray;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.terms:hover{
+    transition: 1m;
+    color: white;
+}
+.inc{
+    margin-left: 170px;
+    margin-top: 645px;
+    position: absolute;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
+}
+
+
+
+
+
+
+
